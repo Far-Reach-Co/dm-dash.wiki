@@ -1,0 +1,1 @@
+db backup script is running on a separate instance of node using nohup. Sometimes this fails and the nohup.out will have some logs regarding that situation. `ps aux | grep node` can be used to find process and `kill <process>` if needed. 
